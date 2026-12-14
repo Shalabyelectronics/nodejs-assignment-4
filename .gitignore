@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+assignment.json
+download.json
+1794856015715-d385f50860298e5c.pdf
+QUESTIONS.md
+AGENTS.md
+CLAUDE.md
+.rules
