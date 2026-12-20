@@ -33,8 +33,5 @@ Part of the **Route Academy Node JS BootCamp**.
 - Seed data: `POST /seed`
 - Products: `PATCH /products/:productName/:productPrice`, `DELETE /products/:productName`
 - Schema changes: `POST` and `DELETE /schema/products/category`, `PATCH /schema/suppliers/contact-number`, `PATCH /schema/products/product-name`
+- Permissions: run `src/permissions.sql` to create the `store_manager` user, grant, revoke and grant again (Q14 to Q16)
 - Reports: `GET /reports/total-sold`, `/reports/highest-stock`, `/reports/suppliers-f`, `/reports/never-sold`, `/reports/sales`
-
-## Not done
-
-Products create, list and get by ID, the Sales endpoints, and the `store_manager` user permissions.
