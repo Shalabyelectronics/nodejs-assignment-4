@@ -22,4 +22,19 @@ Part of the **Route Academy Node JS BootCamp**.
 
 ## Getting started
 
-The app is not written yet. Install and run steps will go here once it is.
+1. Start **MySQL** in the XAMPP Control Panel (MariaDB on port 3306, user `root`, no password).
+2. Install the packages: `npm install`
+3. Create the database and tables: `node src/init-db.js` (press `Ctrl+C` when it prints `retail_store db is ready.`)
+4. Start the server on port 3000: `npm run start:dev`
+
+## API overview
+
+- Suppliers: `POST /suppliers`, `GET /suppliers`, `PUT /suppliers/:id`, `DELETE /suppliers/:id`
+- Seed data: `POST /seed`
+- Products: `PATCH /products/:productName/:productPrice`, `DELETE /products/:productName`
+- Schema changes: `POST` and `DELETE /schema/products/category`, `PATCH /schema/suppliers/contact-number`, `PATCH /schema/products/product-name`
+- Reports: `GET /reports/total-sold`, `/reports/highest-stock`, `/reports/suppliers-f`, `/reports/never-sold`, `/reports/sales`
+
+## Not done
+
+Products create, list and get by ID, the Sales endpoints, and the `store_manager` user permissions.
