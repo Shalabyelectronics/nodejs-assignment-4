@@ -1,0 +1,26 @@
+{
+  "name": "nodejs_assignment_4",
+  "version": "1.0.0",
+  "description": "Database design and a REST API for a small retail store. It covers an ERD, a relational schema mapping, and an Express API over products, suppliers, and sales, including reports and user permissions.",
+  "main": "index.js",
+  "scripts": {
+    "start:dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shalabyelectronics/nodejs-assignment-4.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Shalabyelectronics/nodejs-assignment-4/issues"
+  },
+  "homepage": "https://github.com/Shalabyelectronics/nodejs-assignment-4#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "Assignment 4 - Store API",
+  "collectionId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+  "dateExported": "2026-12-19T08:34:58.966Z",
+  "version": "1.2",
+  "folders": [
+    {
+      "_id": "8de7eea8-675c-4100-b956-cba296a302bf",
+      "name": "1 - Suppliers (Q3)",
+      "containerId": "",
+      "created": "2026-12-19T08:34:58.966Z",
+      "sortNum": 10000
+    },
+    {
+      "_id": "5358b6d6-cf48-45b8-858f-1cfa9a8375a1",
+      "name": "2 - Products (Q2)",
+      "containerId": "",
+      "created": "2026-12-19T08:34:58.966Z",
+      "sortNum": 20000
+    },
+    {
+      "_id": "0ad54f1d-ad99-44be-870a-a786bc848eba",
+      "name": "3 - Sales (Q4)",
+      "containerId": "",
+      "created": "2026-12-19T08:34:58.966Z",
+      "sortNum": 30000
+    },
+    {
+      "_id": "21fda644-0cbe-4acb-a29e-f3c256f04e63",
+      "name": "4 - Schema changes (Q5)",
+      "containerId": "",
+      "created": "2026-12-19T08:34:58.966Z",
+      "sortNum": 40000
+    },
+    {
+      "_id": "7603c0dc-3aac-4d2a-8311-76250c6aec5a",
+      "name": "5 - Seed, update, delete (Q6-Q8)",
+      "containerId": "",
+      "created": "2026-12-19T08:34:58.966Z",
+      "sortNum": 50000
+    },
+    {
+      "_id": "7a458ca8-c740-4afc-b8a3-2083c200fdf7",
+      "name": "6 - Reports (Q9-Q13)",
+      "containerId": "",
+      "created": "2026-12-19T08:34:58.966Z",
+      "sortNum": 60000
+    }
+  ],
+  "requests": [
+    {
+      "_id": "75497ebb-0a19-43e4-a3e3-78ff39b54b86",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "8de7eea8-675c-4100-b956-cba296a302bf",
+      "name": "Create supplier",
+      "url": "http://localhost:3000/suppliers",
+      "method": "POST",
+      "sortNum": 10000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"SupplierName\": \"Test Supplier\",\n  \"ContactNumber\": \"01000000000\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "144e3353-d4eb-435c-bd90-319640f632f5",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "8de7eea8-675c-4100-b956-cba296a302bf",
+      "name": "Get all suppliers",
+      "url": "http://localhost:3000/suppliers",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "418b29fe-03ee-4d9c-ad7c-96fb9dd25f27",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "8de7eea8-675c-4100-b956-cba296a302bf",
+      "name": "Update supplier",
+      "url": "http://localhost:3000/suppliers/1",
+      "method": "PUT",
+      "sortNum": 30000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"SupplierName\": \"Updated Supplier\",\n  \"ContactNumber\": \"01111111111\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "3747f83b-440e-4bc6-a042-a9db04169ed1",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "8de7eea8-675c-4100-b956-cba296a302bf",
+      "name": "Delete supplier",
+      "url": "http://localhost:3000/suppliers/1",
+      "method": "DELETE",
+      "sortNum": 40000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "59d508ab-f19b-419a-b48c-89fc246d9926",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "5358b6d6-cf48-45b8-858f-1cfa9a8375a1",
+      "name": "Create product",
+      "url": "http://localhost:3000/products",
+      "method": "POST",
+      "sortNum": 50000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"ProductName\": \"Juice\",\n  \"Price\": 12.5,\n  \"StockQuantity\": 20,\n  \"SupplierID\": 1\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "0aedf626-4ad6-4971-8899-e8476c686490",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "5358b6d6-cf48-45b8-858f-1cfa9a8375a1",
+      "name": "Get all products",
+      "url": "http://localhost:3000/products",
+      "method": "GET",
+      "sortNum": 60000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "b69e319f-f5a8-4779-b026-ce8119543c59",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "5358b6d6-cf48-45b8-858f-1cfa9a8375a1",
+      "name": "Get product by ID",
+      "url": "http://localhost:3000/products/1",
+      "method": "GET",
+      "sortNum": 70000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "93a73853-1949-463e-b078-24d46a4b5e59",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "5358b6d6-cf48-45b8-858f-1cfa9a8375a1",
+      "name": "Update product",
+      "url": "http://localhost:3000/products/1",
+      "method": "PUT",
+      "sortNum": 80000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"ProductName\": \"Juice\",\n  \"Price\": 14,\n  \"StockQuantity\": 18,\n  \"SupplierID\": 1\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "c87e3323-1b5b-472c-9470-74e832d9ef68",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "5358b6d6-cf48-45b8-858f-1cfa9a8375a1",
+      "name": "Delete product",
+      "url": "http://localhost:3000/products/1",
+      "method": "DELETE",
+      "sortNum": 90000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "b8cb58f8-9912-42f6-b78c-43b30906f8db",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "0ad54f1d-ad99-44be-870a-a786bc848eba",
+      "name": "Record sale",
+      "url": "http://localhost:3000/sales",
+      "method": "POST",
+      "sortNum": 100000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"ProductID\": 1,\n  \"QuantitySold\": 2,\n  \"SaleDate\": \"2025-05-20\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "bd00b10a-0e02-484c-bece-8a553b3b7634",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "0ad54f1d-ad99-44be-870a-a786bc848eba",
+      "name": "Get all sales",
+      "url": "http://localhost:3000/sales",
+      "method": "GET",
+      "sortNum": 110000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "74080f8b-b517-4b9d-938d-2754bd189c38",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "0ad54f1d-ad99-44be-870a-a786bc848eba",
+      "name": "Get sales of one product",
+      "url": "http://localhost:3000/products/1/sales",
+      "method": "GET",
+      "sortNum": 120000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "9fd2f696-7b1f-4013-9c0e-a63cc27142c5",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "21fda644-0cbe-4acb-a29e-f3c256f04e63",
+      "name": "Add Category column",
+      "url": "http://localhost:3000/schema/products/category",
+      "method": "POST",
+      "sortNum": 130000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "568f6c10-098a-4b26-a6c1-043db6c81462",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "21fda644-0cbe-4acb-a29e-f3c256f04e63",
+      "name": "Remove Category column",
+      "url": "http://localhost:3000/schema/products/category",
+      "method": "DELETE",
+      "sortNum": 140000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "5e5e0567-6a47-44aa-8840-4e88bdf42861",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "21fda644-0cbe-4acb-a29e-f3c256f04e63",
+      "name": "ContactNumber to VARCHAR(15)",
+      "url": "http://localhost:3000/schema/suppliers/contact-number",
+      "method": "PATCH",
+      "sortNum": 150000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "19fedca6-2738-4d36-a127-1684f4adf23f",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "21fda644-0cbe-4acb-a29e-f3c256f04e63",
+      "name": "ProductName NOT NULL",
+      "url": "http://localhost:3000/schema/products/product-name",
+      "method": "PATCH",
+      "sortNum": 160000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "bc766040-c13f-43f3-9343-5bd0f41617c5",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "7603c0dc-3aac-4d2a-8311-76250c6aec5a",
+      "name": "Q6 Insert seed data",
+      "url": "http://localhost:3000/seed",
+      "method": "POST",
+      "sortNum": 170000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "d6f0e1fe-e3d1-4776-920a-7bf0ce646bf7",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "7603c0dc-3aac-4d2a-8311-76250c6aec5a",
+      "name": "Q7 Update Bread price to 25",
+      "url": "http://localhost:3000/products/bread/price",
+      "method": "PATCH",
+      "sortNum": 180000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"Price\": 25\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "c293fb8b-9145-42d9-8680-3ff096ccf4b7",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "7603c0dc-3aac-4d2a-8311-76250c6aec5a",
+      "name": "Q8 Delete Eggs",
+      "url": "http://localhost:3000/products/eggs",
+      "method": "DELETE",
+      "sortNum": 190000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "c6aea08f-a618-4896-8e35-a4103b78be8e",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "7a458ca8-c740-4afc-b8a3-2083c200fdf7",
+      "name": "Q9 Total sold per product",
+      "url": "http://localhost:3000/reports/total-sold",
+      "method": "GET",
+      "sortNum": 200000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "0d7a474f-7efb-48f4-817e-4eb425337b69",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "7a458ca8-c740-4afc-b8a3-2083c200fdf7",
+      "name": "Q10 Highest stock product",
+      "url": "http://localhost:3000/reports/highest-stock",
+      "method": "GET",
+      "sortNum": 210000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "51dbca4e-2e15-4c0c-8bae-7b8aa440331a",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "7a458ca8-c740-4afc-b8a3-2083c200fdf7",
+      "name": "Q11 Suppliers starting with F",
+      "url": "http://localhost:3000/reports/suppliers-f",
+      "method": "GET",
+      "sortNum": 220000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "091b68bb-9a29-483c-9fe6-8d5f600c0887",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "7a458ca8-c740-4afc-b8a3-2083c200fdf7",
+      "name": "Q12 Never sold products",
+      "url": "http://localhost:3000/reports/never-sold",
+      "method": "GET",
+      "sortNum": 230000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    },
+    {
+      "_id": "127b45bb-44b9-45bf-806b-165da78388da",
+      "colId": "45f69f8b-e4cc-4685-806c-d6dbf6ac7065",
+      "containerId": "7a458ca8-c740-4afc-b8a3-2083c200fdf7",
+      "name": "Q13 Sales with product names",
+      "url": "http://localhost:3000/reports/sales",
+      "method": "GET",
+      "sortNum": 240000,
+      "created": "2026-12-19T08:34:58.966Z",
+      "modified": "2026-12-19T08:34:58.966Z",
+      "headers": []
+    }
+  ],
+  "settings": {}
+}
