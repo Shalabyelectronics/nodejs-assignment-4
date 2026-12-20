@@ -209,6 +209,42 @@ app.delete("/suppliers/:id", async (req, res) => {
   res.json({ message: "Add Supplier Record ID number with you request." });
 });
 
+app.get("/reports/total-sold", async (req, res) => {
+  const [rows] =
+    await pool.execute(`SELECT ProductID, SUM(QuantitySold) AS TotalSold FROM retail_store.Sales 
+    GROUP BY ProductID`);
+  res.json(rows);
+});
+
+app.get("/reports/highest-stock", async (req, res) => {
+  const [result] =
+    await pool.execute(`SELECT ProductName, StockQuantity FROM retail_store.Products 
+    ORDER BY StockQuantity DESC 
+    LIMIT 1`);
+  res.json(result);
+});
+app.get("/reports/suppliers-f", async (req, res) => {
+  const [result] =
+    await pool.execute(`SELECT SupplierName  FROM retail_store.Suppliers 
+    WHERE SupplierName LIKE "F%"`);
+  res.json(result);
+});
+app.get("/reports/never-sold", async (req, res) => {
+  const [result] =
+    await pool.execute(`SELECT ProductName FROM retail_store.Products AS p
+      LEFT JOIN  retail_store.Sales as s
+      ON p.ProductID = s.ProductID
+    WHERE s.SaleID is NULL`);
+  res.json(result);
+});
+app.get("/reports/sales", async (req, res) => {
+  const [result] =
+    await pool.execute(`SELECT ProductName,QuantitySold,SaleDate   FROM retail_store.Products AS p
+      JOIN retail_store.Sales AS s 
+      ON p.ProductID = s.ProductID`);
+  res.json(result);
+});
+
 app.listen(PORT, (err) => {
   if (err) {
     console.log(err);
