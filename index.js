@@ -16,6 +16,7 @@ async function checkConnection() {
 checkConnection();
 
 app.use(express.json());
+
 app.post("/suppliers", async (req, res) => {
   if (req?.body) {
     const { SupplierName, ContactNumber } = req?.body;
@@ -75,6 +76,24 @@ app.post("/seed", async (req, res) => {
   res.json({ supplierID: supplier["insertId"] });
 });
 
+app.post("/schema/products/category", async (req, res) => {
+  await pool.execute(
+    `ALTER TABLE retail_store.Products ADD COLUMN Category VARCHAR(50)`,
+  );
+  res.json({
+    message: "Category column added to products table successfully.",
+  });
+});
+app.delete("/schema/products/category", async (req, res) => {
+  await pool.execute(
+    `ALTER TABLE retail_store.Products 
+    DROP COLUMN  Category`,
+  );
+  res.json({
+    message: "Category column deleted from products table successfully.",
+  });
+});
+
 app.patch("/products/:productName/:productPrice", async (req, res) => {
   if (req?.params?.productName && req?.params?.productPrice) {
     await pool.execute(
@@ -94,6 +113,23 @@ app.patch("/products/:productName/:productPrice", async (req, res) => {
     return;
   }
   res.status(403).json({ message: "please " });
+});
+
+app.patch("/schema/suppliers/contact-number", async (req, res) => {
+  await pool.execute(
+    `ALTER TABLE retail_store.Suppliers MODIFY ContactNumber VARCHAR(15)`,
+  );
+
+  res.json({ message: "Contact number data type updated successfully." });
+});
+app.patch("/schema/products/product-name", async (req, res) => {
+  await pool.execute(
+    `ALTER TABLE retail_store.Products MODIFY ProductName VARCHAR(100) NOT NULL`,
+  );
+
+  res.json({
+    message: "product name data type and is not null updated successfully.",
+  });
 });
 
 app.delete("/products/:productName", async (req, res) => {
@@ -172,6 +208,7 @@ app.delete("/suppliers/:id", async (req, res) => {
   }
   res.json({ message: "Add Supplier Record ID number with you request." });
 });
+
 app.listen(PORT, (err) => {
   if (err) {
     console.log(err);
