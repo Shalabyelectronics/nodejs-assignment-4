@@ -23,11 +23,3 @@ Part of the **Route Academy Node JS BootCamp**.
 ## Getting started
 
 The app is not written yet. Install and run steps will go here once it is.
-
-## Status
-
-See [PROGRESS.md](PROGRESS.md) for objectives and checkpoints.
-
-## Resources
-
-Helpful links collected while working: [RESOURCES.md](RESOURCES.md).
